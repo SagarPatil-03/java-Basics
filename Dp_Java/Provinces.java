@@ -37,6 +37,7 @@ public class Provinces {
             {1, 1, 0},
             {1, 1, 0},
             {0, 0, 1}
+            
         };
 
         System.out.println(findCircleNum(isConnected));
