@@ -17,7 +17,7 @@ public class MinClimbingStaircase {
         }
 
         int ans = Math.min(dp[n - 1], dp[n - 2]);
-
+//Wrong statement
         System.out.println("Minimum Cost: " + ans);
         
     }
