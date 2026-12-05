@@ -69,4 +69,4 @@ class NQueen {
         System.out.println("Total Solutions: " + result.size());
     }
 }
-// ask By infosys VIMP Problem.
+// ask By infosys VIMP Problem .
