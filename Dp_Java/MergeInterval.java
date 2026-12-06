@@ -3,6 +3,7 @@ import java.util.*;
 
 class MergeInterval {
 
+    //Ask By Infosys.
     public static int[][] insert(int[][] intervals, int[] newInterval) {
 
         List<int[]> list = new ArrayList<>();
