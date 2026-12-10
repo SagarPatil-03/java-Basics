@@ -1,6 +1,6 @@
 
 import java.util.*;
-
+// Ask by infosys.
 public class MergeIntervals {
 
     public static int[][] merge(int[][] intervals) {
