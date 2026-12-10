@@ -1,6 +1,6 @@
 
 import java.util.*;
-// Ask by infosys fo sp role .
+// Ask by infosys fo sp role.
 public class MergeIntervals {
 
     public static int[][] merge(int[][] intervals) {
