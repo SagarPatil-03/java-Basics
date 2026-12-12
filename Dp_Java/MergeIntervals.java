@@ -1,4 +1,4 @@
-mport java.util.*;
+import java.util.*;
 // Ask by infosys fo sp role .
 public class MergeIntervals {
 
