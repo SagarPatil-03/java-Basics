@@ -37,4 +37,5 @@ public class MergeIntervals {
             System.out.println(Arrays.toString(interval));
         }
     }
+    
 }
