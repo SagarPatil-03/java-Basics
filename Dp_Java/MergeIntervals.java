@@ -34,7 +34,6 @@ public class MergeIntervals {
         int[][] ans = merge(intervals);
 
         for (int[] interval : ans) {
-            
             System.out.println(Arrays.toString(interval));
         }
     }
