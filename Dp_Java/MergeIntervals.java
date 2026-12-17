@@ -29,6 +29,7 @@ public class MergeIntervals {
             {2, 6},
             {8, 10},
             {15, 18}
+            
         };
 
         int[][] ans = merge(intervals);
